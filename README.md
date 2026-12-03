@@ -1,6 +1,7 @@
 <div align="center">
 
 # ✦ NeonChat
+# ✦ NeonChat
 
 ### A new way to stay connected.
 
