@@ -417,6 +417,31 @@ Check the repository for the applicable license.
 
 **Your conversations. Your community. Your NeonChat.**
 
+
+---
+
+<div align="center">
+
+# 🔥 Something is rising.
+
+### NEONCHAT — PROJECT PHOENIX
+
+**CODENAME: PHOENIX**
+
+A new chapter. A new vision. A complete rebirth.
+
+The next evolution of NeonChat is on the horizon.
+
+Some things are about to change forever.
+
+**This is more than an update.**
+
+*From the ashes, something new will emerge.*
+
+`PROJECT PHOENIX — COMING SOON`
+
+</div>
+
 Made with care by **D9 Dev Project**.
 
 [GitHub Repository](https://github.com/markneophytousecond/neonchat) · [Releases](https://github.com/markneophytousecond/neonchat/releases) · [Report a Bug](https://github.com/markneophytousecond/neonchat/issues)
